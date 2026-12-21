@@ -29,3 +29,6 @@ fn test() {
     assert_eq!(r#"192.168.1.1"#.parse::<Ipv4Addr>().unwrap(), Ipv4Addr::new(192, 168, 1, 1));
 }
 ```
+
+# Similar Packages
+- [culit](https://crates.io/crates/culit) Customize *suffixes* instead of types
